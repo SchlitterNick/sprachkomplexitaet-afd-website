@@ -1,6 +1,6 @@
 /* ---------------------------------------------------------------------------
-   Layout & Design. Mobile-first, nur Systemschriften (keine externen Fonts
-   -> DSGVO). Farben der Grafiken stehen in js/app.js und js/charts.js.
+   Layout & Design. Mobile-first, nur Systemschriften 
+Farben der Grafiken stehen in js/app.js und js/charts.js.
 --------------------------------------------------------------------------- */
 :root{
   --bg:#f7f5ee; --card:#fffefa; --soft:#eeebe0; --line:#dad6c8; --rule:#b9b4a2;
