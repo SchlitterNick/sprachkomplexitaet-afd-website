@@ -29,7 +29,6 @@
   const VIEWS = ["overview", ...SECTIONS.map(s => s.key), "top"];
 
   // Kernergebnisse für die Startseite: vorhergesagte Werte aus dem Regressionsmodell
-  // des Blogbeitrags (nicht aus den Rohdaten berechnet).
   const RESULT_SCALE = [2.10, 2.22];
   const RESULTS = [
     { key: "party", rows: [{ l: "party.AFD", v: 2.20, c: AFD_BLUE }, { l: "res.others", v: 2.15, c: GREY }] },
