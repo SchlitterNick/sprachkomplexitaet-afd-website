@@ -1,6 +1,6 @@
 // ---------------------------------------------------------------------------
 // Alle Texte der Seite in Deutsch und Englisch. Schlüssel müssen in beiden
-// Sprachen vorhanden sein; fehlt einer, wird der deutsche Text gezeigt.
+// Sprachen vorhanden sein; fehlt einer, wird der deutsche Text gezeigt. 
 // {platzhalter} werden von js/app.js ersetzt.
 // ---------------------------------------------------------------------------
 window.I18N = {
