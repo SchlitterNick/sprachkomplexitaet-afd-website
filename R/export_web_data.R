@@ -1,20 +1,13 @@
 # =============================================================================
-# Export der Reden-Daten für die Webseite  ->  data/speeches.json
+# Export der Reden-Daten für die Webseite
 # -----------------------------------------------------------------------------
-# Eingabe : R/data/speeches_clean.csv   (Ergebnis von engineering.R)
-# Ausgabe : data/speeches.json          (wird von der Webseite geladen)
-#
-# Arbeitsverzeichnis ist der Ordner R/ – beide Pfade unten sind relativ dazu.
-#
-# Der Export wendet exakt denselben Präsidiums-Filter an wie analysis_final.R,
-# damit die Webseite dieselben Reden zeigt wie der Blogbeitrag (47.144 Reden).
-# Es werden KEINE Redetexte exportiert, nur Metadaten + Surprisal.
+# Eingabe : R/data/speeches_clean.csv   
+# Ausgabe : data/speeches.json (wird von der Webseite geladen)
 # =============================================================================
 
 library(tidyverse)
 library(jsonlite)
 
-# setwd("C:/Users/noah_/Blogbeitrag_Sprache_AfD")   # <- bei Bedarf anpassen
 
 IN_FILE  <- "data/speeches_clean.csv"
 OUT_FILE <- "../data/speeches.json"   # data/ im Hauptordner der Webseite
@@ -22,7 +15,7 @@ TXT_DIR  <- "../data/texts"           # Redetexte, eine Datei je Person
 
 raw <- read_csv(IN_FILE, show_col_types = FALSE)
 
-# ---- 1. Präsidiumsmitglieder in ihrer Amtszeit entfernen (wie analysis_final.R) ----
+# Reden von Präsidiumsmitgliedern entfernen
 PRESIDIUM_TERMS <- tribble(
   ~name, ~office, ~term_start, ~term_end,
   "Wolfgang Schäuble", "Präsident", "2017-10-24", "2021-10-26",
@@ -52,7 +45,7 @@ d <- raw |>
 
 message("Reden im Export: ", nrow(d), " | Redner:innen: ", n_distinct(d$name))
 
-# ---- 2. Kodierung für kompaktes JSON ------------------------------------------
+# Kodierung für json-Export
 PARTIES <- c("AFD", "CDU/CSU", "SPD", "GRUENE", "FDP", "DIELINKE")
 d <- d |> filter(as.character(party) %in% PARTIES)
 
@@ -103,7 +96,7 @@ dir.create(dirname(OUT_FILE), showWarnings = FALSE, recursive = TRUE)
 write_json(out, OUT_FILE, auto_unbox = TRUE, digits = 4, na = "null")
 message("Geschrieben: ", OUT_FILE, " (", round(file.size(OUT_FILE) / 1e6, 2), " MB)")
 
-# ---- 3. Redetexte: eine Datei je Person ----------------------------------------
+# Export der Redetexte (Eine Datei pro Rede)
 # data/texts/<spk>.json = Texte der Person in derselben Reihenfolge wie ihre Zeilen
 # in speeches.json. Die Webseite lädt eine Datei erst, wenn man eine Rede anklickt.
 unlink(TXT_DIR, recursive = TRUE)
