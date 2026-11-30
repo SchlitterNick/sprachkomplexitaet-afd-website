@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Erzeugt SYNTHETISCHE Demo-Daten (data/speeches.demo.json).
+"""Erzeugt synthetische Demo-Daten (data/speeches.demo.json).
 
 Die Werte sind zufällig erzeugt und haben nichts mit echten Abgeordneten oder
 echten Surprisal-Werten zu tun. Sie dienen nur dazu, die Webseite ohne den
 echten Datensatz auszuprobieren. Die Webseite blendet bei Demo-Daten einen
-deutlichen Hinweis ein.
+deutlichen Hinweis ein. Skript ist nur für Pretest gedacht.
 
 Aufruf:  python3 tools/make_demo_data.py
 """
