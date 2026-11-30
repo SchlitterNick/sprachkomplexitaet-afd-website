@@ -1,8 +1,7 @@
 // ---------------------------------------------------------------------------
 // Chart-Engine: Canvas-basierte, interaktive Dot-Histogramme (eine Bahn je
 // Gruppe, Punkte oder Piktogramm-Figuren) und Streudiagramm.
-// Es werden immer ALLE Datenpunkte gezeichnet – statt eine Stichprobe zu
-// ziehen, schrumpft die Punktgröße und die Bahnen wachsen mit der Datenmenge.
+// Es werden immer alle Datenpunkte gezeichnet
 // Abhängigkeit: D3 v7 (js/vendor/d3.min.js)
 // ---------------------------------------------------------------------------
 (() => {
