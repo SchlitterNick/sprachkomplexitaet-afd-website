@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// Zentrale Einstellungen – hier einfach anpassen, kein weiterer Code nötig.
+// Zentrale Einstellungen
 // Alle Texte (Deutsch / Englisch) stehen in js/i18n.js.
 // ---------------------------------------------------------------------------
 window.SITE = {
