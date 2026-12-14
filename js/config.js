@@ -9,8 +9,8 @@ window.SITE = {
   // Redetexte: eine Datei je Person (<Nummer>.json), wird erst bei Klick geladen
   textUrl: "data/texts",
 
-  // Link zum Blogbeitrag je Sprache. "#" ist ein PLATZHALTER – hier die echte URL eintragen.
-  blogUrl: { de: "#", en: "#" },
+  // Link zum Blogbeitrag je Sprache.
+  blogUrl: { de: "https://www.politik-wissenschaft.org/2026/12/14/einfache-botschaften-einfache-sprache-die-sprachkomplexitat-der-afd/", en: "https://www.politik-wissenschaft.org/2026/12/14/einfache-botschaften-einfache-sprache-die-sprachkomplexitat-der-afd/" },
 
   // Einzeiler „Befund der Studie“ unter jeder Grafik anzeigen (false = ausblenden)
   showFindings: true,
