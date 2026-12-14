@@ -27,6 +27,3 @@ R/export_web_data.R      Export der Daten (Metadaten + Surprisal)
 tools/make_demo_data.py  erzeugt die synthetischen Demo-Daten
 ```
 
-## to-do
-1. **Blog-Link:** In `js/config.js` bei `blogUrl` die URLs eintragen (je Sprache), sobald der Blog publiziert wurde. Solange dort `"#"` steht, sind die Blog-Links Platzhalter ohne Ziel.
-
